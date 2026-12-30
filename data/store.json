@@ -1,0 +1,499 @@
+{
+  "newsletterSubscribers": [
+    "test@gmail.com",
+    "speed-seo-check@example.com",
+    "review-footer-check@example.com",
+    "proxy-newsletter-check@example.com",
+    "final-newsletter-check@example.com",
+    "smtp-newsletter-log-check@example.com",
+    "fresh-newsletter-check@example.com",
+    "ipv4-newsletter-check@example.com"
+  ],
+  "consultations": [
+    {
+      "id": "FORMA-MY8J2703",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "projectType": "Living room",
+      "details": "tedstrfevgrtbrt",
+      "submittedAt": "2026-12-29T09:52:34.035Z"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "F-1001",
+      "name": "test",
+      "email": "test@gmail.com",
+      "items": [
+        {
+          "id": "cove-chair",
+          "name": "The Cove lounge chair",
+          "quantity": 1,
+          "price": 649
+        }
+      ],
+      "subtotal": 649,
+      "createdAt": "2026-12-28T11:57:40.629Z",
+      "estimatedDeliveryStart": "2027-01-04T11:57:40.629Z",
+      "estimatedDeliveryEnd": "2027-01-06T11:57:40.629Z",
+      "fulfillmentStatus": "confirmed"
+    },
+    {
+      "orderId": "F-1002",
+      "name": "test",
+      "email": "test@gmail.com",
+      "items": [
+        {
+          "id": "cove-chair",
+          "name": "The Cove lounge chair",
+          "quantity": 1,
+          "price": 649
+        }
+      ],
+      "subtotal": 649,
+      "paymentMethod": "cod",
+      "paymentStatus": "cash_on_delivery",
+      "createdAt": "2026-12-28T12:06:15.488Z",
+      "estimatedDeliveryStart": "2027-01-04T12:06:15.488Z",
+      "estimatedDeliveryEnd": "2027-01-06T12:06:15.488Z",
+      "fulfillmentStatus": "confirmed"
+    },
+    {
+      "orderId": "F-1003",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "address": {
+        "line1": "1221",
+        "line2": "test",
+        "city": "test",
+        "region": "test",
+        "postalCode": "112",
+        "country": "test"
+      },
+      "items": [
+        {
+          "id": "cove-chair",
+          "name": "The Cove lounge chair",
+          "quantity": 1,
+          "price": 649
+        }
+      ],
+      "subtotal": 649,
+      "paymentMethod": "cod",
+      "paymentStatus": "cash_on_delivery",
+      "createdAt": "2026-12-28T12:14:35.606Z",
+      "estimatedDeliveryStart": "2027-01-04T12:14:35.606Z",
+      "estimatedDeliveryEnd": "2027-01-06T12:14:35.606Z",
+      "fulfillmentStatus": "confirmed"
+    },
+    {
+      "orderId": "F-1004",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "address": {
+        "line1": "1221",
+        "line2": "test",
+        "city": "test",
+        "region": "test",
+        "postalCode": "112",
+        "country": "test"
+      },
+      "items": [
+        {
+          "id": "cove-chair",
+          "name": "The Cove lounge chair",
+          "quantity": 1,
+          "price": 649
+        }
+      ],
+      "subtotal": 649,
+      "paymentMethod": "cod",
+      "paymentStatus": "cash_on_delivery",
+      "createdAt": "2026-12-29T04:01:59.921Z",
+      "estimatedDeliveryStart": "2027-01-05T04:01:59.921Z",
+      "estimatedDeliveryEnd": "2027-01-07T04:01:59.921Z",
+      "fulfillmentStatus": "confirmed"
+    },
+    {
+      "orderId": "F-1005",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "address": {
+        "line1": "121",
+        "line2": "test",
+        "city": "test",
+        "region": "test",
+        "postalCode": "112",
+        "country": "test"
+      },
+      "items": [
+        {
+          "id": "cove-chair",
+          "name": "The Cove lounge chair",
+          "quantity": 1,
+          "price": 649
+        }
+      ],
+      "subtotal": 649,
+      "paymentMethod": "cod",
+      "paymentStatus": "cash_on_delivery",
+      "createdAt": "2026-12-29T06:41:37.868Z",
+      "estimatedDeliveryStart": "2027-01-05T06:41:37.868Z",
+      "estimatedDeliveryEnd": "2027-01-07T06:41:37.868Z",
+      "fulfillmentStatus": "confirmed"
+    },
+    {
+      "orderId": "F-1006",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "address": {
+        "line1": "1221",
+        "line2": "test",
+        "city": "test",
+        "region": "test",
+        "postalCode": "112",
+        "country": "test"
+      },
+      "items": [
+        {
+          "id": "form-lamp",
+          "name": "Form pendant light",
+          "quantity": 1,
+          "price": 385,
+          "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+          "material": "Linen / brushed brass"
+        }
+      ],
+      "subtotal": 385,
+      "discountCode": "",
+      "discountAmount": 0,
+      "shippingMethod": "standard",
+      "shippingCost": 0,
+      "total": 385,
+      "notes": "2212",
+      "paymentMethod": "cod",
+      "paymentStatus": "cash_on_delivery",
+      "fulfillmentStatus": "confirmed",
+      "createdAt": "2026-12-29T09:37:50.345Z",
+      "estimatedDeliveryStart": "2027-01-05T09:37:50.345Z",
+      "estimatedDeliveryEnd": "2027-01-07T09:37:50.345Z"
+    }
+  ],
+  "contactMessages": [
+    {
+      "id": "MSG-MY8EGM05",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543210",
+      "topic": "Order & delivery support",
+      "room": "Bedroom",
+      "message": "test website",
+      "submittedAt": "2026-12-29T07:43:48.581Z"
+    },
+    {
+      "id": "MSG-MY8I6ONG",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Material samples",
+      "room": "Living room",
+      "message": "assdsdfsdfdss",
+      "submittedAt": "2026-12-29T09:28:03.916Z"
+    },
+    {
+      "id": "MSG-MY8IAD4K",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Bedroom",
+      "message": "test message",
+      "submittedAt": "2026-12-29T09:30:55.604Z"
+    },
+    {
+      "id": "MSG-MY8IC24R",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Material samples",
+      "room": "Bedroom",
+      "message": "test game dsfsdfdsf",
+      "submittedAt": "2026-12-29T09:32:14.667Z"
+    },
+    {
+      "id": "MSG-MY8IH7BK",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Material samples",
+      "room": "Bedroom",
+      "message": "test message jkjshkjasdhas",
+      "submittedAt": "2026-12-29T09:36:14.672Z"
+    },
+    {
+      "id": "MSG-MY8JYBVJ",
+      "name": "Review Check",
+      "email": "review@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Full website review contact API check.",
+      "submittedAt": "2026-12-29T10:17:33.343Z"
+    },
+    {
+      "id": "MSG-MY8KD3U0",
+      "name": "dfdfgdfg",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Dining space",
+      "message": "test web form",
+      "submittedAt": "2026-12-29T10:29:02.760Z"
+    },
+    {
+      "id": "MSG-MY8LATZL",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Trade & interior architects",
+      "room": "Bedroom",
+      "message": "test website",
+      "submittedAt": "2026-12-29T10:55:16.305Z"
+    },
+    {
+      "id": "MSG-MY8LVPCV",
+      "name": "Review Contact Check",
+      "email": "review-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Full website review contact SMTP check.",
+      "submittedAt": "2026-12-29T11:11:30.079Z"
+    },
+    {
+      "id": "MSG-MY8M8U3A",
+      "name": "test11",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Bedroom",
+      "message": "test1211122",
+      "submittedAt": "2026-12-29T11:21:42.742Z"
+    },
+    {
+      "id": "MSG-MY8M9JY3",
+      "name": "test11",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Bedroom",
+      "message": "test112211",
+      "submittedAt": "2026-12-29T11:22:16.251Z"
+    },
+    {
+      "id": "MSG-MY8MAMJY",
+      "name": "Browser Contact Check",
+      "email": "browser-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Browser contact form submit verification.",
+      "submittedAt": "2026-12-29T11:23:06.286Z"
+    },
+    {
+      "id": "MSG-MY8MAO53",
+      "name": "Proxy Contact Check",
+      "email": "proxy-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Vite proxy contact form verification.",
+      "submittedAt": "2026-12-29T11:23:08.343Z"
+    },
+    {
+      "id": "MSG-MY8MC5BM",
+      "name": "Proxy Contact Check 2",
+      "email": "proxy-contact-check-2@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Vite proxy contact form verification 2.",
+      "submittedAt": "2026-12-29T11:24:17.266Z"
+    },
+    {
+      "id": "MSG-MY8MCWF1",
+      "name": "test11",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Material samples",
+      "room": "Bedroom",
+      "message": "test112233",
+      "submittedAt": "2026-12-29T11:24:52.381Z"
+    },
+    {
+      "id": "MSG-MY8MD79X",
+      "name": "Final Contact Check",
+      "email": "final-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Final contact submit verification.",
+      "submittedAt": "2026-12-29T11:25:06.453Z"
+    },
+    {
+      "id": "MSG-MY8ME2JJ",
+      "name": "SMTP Log Check",
+      "email": "smtp-log-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "SMTP log check message.",
+      "submittedAt": "2026-12-29T11:25:46.975Z"
+    },
+    {
+      "id": "MSG-MY8MFOT9",
+      "name": "Fresh Contact Check",
+      "email": "fresh-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Fresh contact SMTP verification.",
+      "submittedAt": "2026-12-29T11:27:02.493Z"
+    },
+    {
+      "id": "MSG-MY8MFP5G",
+      "name": "Fresh Proxy Check",
+      "email": "fresh-proxy-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Fresh Vite proxy contact verification.",
+      "submittedAt": "2026-12-29T11:27:02.932Z"
+    },
+    {
+      "id": "MSG-MY8ML952",
+      "name": "test11",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Living room",
+      "message": "test111222333",
+      "submittedAt": "2026-12-29T11:31:22.118Z"
+    },
+    {
+      "id": "MSG-MY8MVLDJ",
+      "name": "IPv4 Contact Check",
+      "email": "ipv4-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "IPv4 contact API verification.",
+      "submittedAt": "2026-12-29T11:39:24.535Z"
+    },
+    {
+      "id": "MSG-MY8N05CP",
+      "name": "Current Contact Check",
+      "email": "current-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Current contact server verification.",
+      "submittedAt": "2026-12-29T11:42:57.049Z"
+    },
+    {
+      "id": "MSG-MY8NDEMP",
+      "name": "test1111",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Dining space",
+      "message": "tweseeeeeee",
+      "submittedAt": "2026-12-29T11:53:15.601Z"
+    },
+    {
+      "id": "MSG-MY8NDKCZ",
+      "name": "Fallback Contact Check",
+      "email": "fallback-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Fallback contact API verification.",
+      "submittedAt": "2026-12-29T11:53:23.027Z"
+    },
+    {
+      "id": "MSG-MY8NDLXB",
+      "name": "Proxy Contact Check",
+      "email": "proxy-contact-check@example.com",
+      "phone": "9876543210",
+      "topic": "Design consultation",
+      "room": "Living room",
+      "message": "Vite proxy contact verification.",
+      "submittedAt": "2026-12-29T11:53:25.055Z"
+    },
+    {
+      "id": "MSG-MY8OCOGT",
+      "name": "test1111",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Material samples",
+      "room": "Bedroom",
+      "message": "test test test",
+      "submittedAt": "2026-12-29T12:20:41.309Z"
+    },
+    {
+      "id": "MSG-MY9PBQHL",
+      "name": "dfdfgdfg",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Living room",
+      "message": "test website",
+      "submittedAt": "2026-12-30T05:35:43.066Z"
+    },
+    {
+      "id": "MSG-MY9PL2X9",
+      "name": "test",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Design consultation",
+      "room": "Bedroom",
+      "message": "test test test",
+      "submittedAt": "2026-12-30T05:42:59.085Z"
+    },
+    {
+      "id": "MSG-MY9PWZKF",
+      "name": "dfdfgdfg",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Bedroom",
+      "message": "test test test",
+      "submittedAt": "2026-12-30T05:52:14.607Z"
+    },
+    {
+      "id": "MSG-MY9Q0QX1",
+      "name": "test1111",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Trade & interior architects",
+      "room": "Dining space",
+      "message": "test test test",
+      "submittedAt": "2026-12-30T05:55:10.021Z"
+    },
+    {
+      "id": "MSG-MY9T0YE2",
+      "name": "test11",
+      "email": "test@gmail.com",
+      "phone": "9876543212",
+      "topic": "Order & delivery support",
+      "room": "Bedroom",
+      "message": "test website",
+      "submittedAt": "2026-12-30T07:19:18.554Z"
+    }
+  ]
+}
